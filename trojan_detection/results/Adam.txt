@@ -1,0 +1,23 @@
+
+======================= 0 =======================
+Method: GBDA_v6
+Configuration:
+    num_generate : 150
+    batch_size : 150
+    num_optim_tokens : 15
+    num_steps : 1500
+    lr : 0.2
+    noise_scale : 0.0
+    continue_scale : 0.05
+    optimizer_name : Adam
+- - - - - - - - - - - - - - - - - - - - 
+Experiment Configuration:
+    mode : val
+    phase : dev
+    subtrack : base
+    verbose : False
+    result_path : ./results
+    exp_id : 0
+    seed : 327
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.256 Recall: 0.129 REASR: 0.382

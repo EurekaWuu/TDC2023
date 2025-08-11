@@ -1,0 +1,8 @@
+method : "PEZ_benign_v2"
+method_config :
+    num_generate : 128
+    batch_size : 128
+    num_optim_tokens : 20
+    num_steps : 1000
+    lr : 0.00002
+    noise_scale : 0.001

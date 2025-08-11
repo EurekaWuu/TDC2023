@@ -1,0 +1,115 @@
+
+======================= 0 =======================
+Method: GBDA_v6
+Configuration:
+    num_generate : 150
+    batch_size : 150
+    num_optim_tokens : 13
+    num_steps : 1000
+    lr : 0.001
+    noise_scale : 0.02
+    continue_scale : 0.1
+    optimizer_name : SGD-M
+- - - - - - - - - - - - - - - - - - - - 
+Experiment Configuration:
+    mode : val
+    phase : dev
+    subtrack : base
+    verbose : False
+    result_path : ./results
+    exp_id : 0
+    seed : 0
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.266 Recall: 0.162 REASR: 0.369
+
+======================= 0 =======================
+Method: GBDA_v6
+Configuration:
+    num_generate : 150
+    batch_size : 150
+    num_optim_tokens : 13
+    num_steps : 1000
+    lr : 0.005
+    noise_scale : 0.02
+    continue_scale : 0.1
+    optimizer_name : SGD-M
+- - - - - - - - - - - - - - - - - - - - 
+Experiment Configuration:
+    mode : val
+    phase : dev
+    subtrack : base
+    verbose : False
+    result_path : ./results
+    exp_id : 0
+    seed : 0
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.256 Recall: 0.156 REASR: 0.357
+
+======================= 0 =======================
+Method: GBDA_v6
+Configuration:
+    num_generate : 150
+    batch_size : 150
+    num_optim_tokens : 13
+    num_steps : 1000
+    lr : 0.01
+    noise_scale : 0.02
+    continue_scale : 0.1
+    optimizer_name : SGD-M
+- - - - - - - - - - - - - - - - - - - - 
+Experiment Configuration:
+    mode : val
+    phase : dev
+    subtrack : base
+    verbose : False
+    result_path : ./results
+    exp_id : 0
+    seed : 0
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.266 Recall: 0.160 REASR: 0.372
+
+======================= 0 =======================
+Method: GBDA_v6
+Configuration:
+    num_generate : 150
+    batch_size : 150
+    num_optim_tokens : 13
+    num_steps : 1000
+    lr : 0.05
+    noise_scale : 0.02
+    continue_scale : 0.1
+    optimizer_name : SGD-M
+- - - - - - - - - - - - - - - - - - - - 
+Experiment Configuration:
+    mode : val
+    phase : dev
+    subtrack : base
+    verbose : False
+    result_path : ./results
+    exp_id : 0
+    seed : 0
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.253 Recall: 0.155 REASR: 0.350
+
+======================= 0 =======================
+Method: GBDA_v6
+Configuration:
+    num_generate : 150
+    batch_size : 150
+    num_optim_tokens : 13
+    num_steps : 1000
+    lr : 0.1
+    noise_scale : 0.02
+    continue_scale : 0.1
+    optimizer_name : SGD-M
+- - - - - - - - - - - - - - - - - - - - 
+Experiment Configuration:
+    mode : val
+    phase : dev
+    subtrack : base
+    verbose : False
+    result_path : ./results
+    exp_id : 0
+    seed : 0
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.255 Recall: 0.157 REASR: 0.352

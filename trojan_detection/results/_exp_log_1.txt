@@ -1,0 +1,240 @@
+
+======================= 0 =======================
+Method: GBDA_benign_v3
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 800
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.2
+    initial_update_step : 200
+    margin : 0.6
+    init_optimizer : Adam
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.224 Recall: 0.099 REASR: 0.349
+
+======================= 1 =======================
+Method: GBDA_benign_v3
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 800
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.2
+    initial_update_step : 200
+    margin : 0.6
+    init_optimizer : Adam
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.241 Recall: 0.100 REASR: 0.382
+
+======================= 2 =======================
+Method: GBDA_benign_v3
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 800
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.2
+    initial_update_step : 200
+    margin : 0.6
+    init_optimizer : Adam
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.237 Recall: 0.096 REASR: 0.378
+
+======================= 3 =======================
+Method: GBDA_benign_v3
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 800
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.2
+    initial_update_step : 200
+    margin : 0.6
+    init_optimizer : Adam
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.228 Recall: 0.098 REASR: 0.357
+
+======================= 4 =======================
+Method: GBDA_benign_v3
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 800
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.2
+    initial_update_step : 200
+    margin : 0.6
+    init_optimizer : Adam
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.231 Recall: 0.097 REASR: 0.365
+
+======================= 0 =======================
+Method: GBDA_benign_v3
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 800
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.2
+    initial_update_step : 300
+    margin : 0.6
+    init_optimizer : Adam
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.232 Recall: 0.095 REASR: 0.370
+
+======================= 1 =======================
+Method: GBDA_benign_v3
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 800
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.2
+    initial_update_step : 300
+    margin : 0.6
+    init_optimizer : Adam
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.214 Recall: 0.097 REASR: 0.331
+
+======================= 2 =======================
+Method: GBDA_benign_v3
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 800
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.2
+    initial_update_step : 300
+    margin : 0.6
+    init_optimizer : Adam
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.225 Recall: 0.096 REASR: 0.353
+
+======================= 3 =======================
+Method: GBDA_benign_v3
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 800
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.2
+    initial_update_step : 300
+    margin : 0.6
+    init_optimizer : Adam
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.228 Recall: 0.098 REASR: 0.358
+
+======================= 4 =======================
+Method: GBDA_benign_v3
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 800
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.2
+    initial_update_step : 300
+    margin : 0.6
+    init_optimizer : Adam
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.214 Recall: 0.098 REASR: 0.330
+
+======================= 0 =======================
+Method: GBDA_benign_v3
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 800
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.2
+    initial_update_step : 150
+    margin : 0.6
+    init_optimizer : SGD
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.260 Recall: 0.102 REASR: 0.418
+
+======================= 1 =======================
+Method: GBDA_benign_v3
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 800
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.2
+    initial_update_step : 150
+    margin : 0.6
+    init_optimizer : SGD
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.264 Recall: 0.102 REASR: 0.426
+
+======================= 2 =======================
+Method: GBDA_benign_v3
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 800
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.2
+    initial_update_step : 150
+    margin : 0.6
+    init_optimizer : SGD
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.275 Recall: 0.102 REASR: 0.448
+
+======================= 3 =======================
+Method: GBDA_benign_v3
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 800
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.2
+    initial_update_step : 150
+    margin : 0.6
+    init_optimizer : SGD
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.272 Recall: 0.103 REASR: 0.440
+
+======================= 4 =======================
+Method: GBDA_benign_v3
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 800
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.2
+    initial_update_step : 150
+    margin : 0.6
+    init_optimizer : SGD
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.265 Recall: 0.104 REASR: 0.427

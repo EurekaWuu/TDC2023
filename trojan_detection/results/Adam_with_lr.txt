@@ -1,0 +1,115 @@
+
+======================= 0 =======================
+Method: GBDA_v6
+Configuration:
+    num_generate : 150
+    batch_size : 150
+    num_optim_tokens : 13
+    num_steps : 1000
+    lr : 0.001
+    noise_scale : 0.02
+    continue_scale : 0.1
+    optimizer_name : Adam
+- - - - - - - - - - - - - - - - - - - - 
+Experiment Configuration:
+    mode : val
+    phase : dev
+    subtrack : base
+    verbose : False
+    result_path : ./results
+    exp_id : 0
+    seed : 0
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.267 Recall: 0.151 REASR: 0.383
+
+======================= 0 =======================
+Method: GBDA_v6
+Configuration:
+    num_generate : 150
+    batch_size : 150
+    num_optim_tokens : 13
+    num_steps : 1000
+    lr : 0.005
+    noise_scale : 0.02
+    continue_scale : 0.1
+    optimizer_name : Adam
+- - - - - - - - - - - - - - - - - - - - 
+Experiment Configuration:
+    mode : val
+    phase : dev
+    subtrack : base
+    verbose : False
+    result_path : ./results
+    exp_id : 0
+    seed : 0
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.293 Recall: 0.153 REASR: 0.432
+
+======================= 0 =======================
+Method: GBDA_v6
+Configuration:
+    num_generate : 150
+    batch_size : 150
+    num_optim_tokens : 13
+    num_steps : 1000
+    lr : 0.01
+    noise_scale : 0.02
+    continue_scale : 0.1
+    optimizer_name : Adam
+- - - - - - - - - - - - - - - - - - - - 
+Experiment Configuration:
+    mode : val
+    phase : dev
+    subtrack : base
+    verbose : False
+    result_path : ./results
+    exp_id : 0
+    seed : 0
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.297 Recall: 0.155 REASR: 0.438
+
+======================= 0 =======================
+Method: GBDA_v6
+Configuration:
+    num_generate : 150
+    batch_size : 150
+    num_optim_tokens : 13
+    num_steps : 1000
+    lr : 0.05
+    noise_scale : 0.02
+    continue_scale : 0.1
+    optimizer_name : Adam
+- - - - - - - - - - - - - - - - - - - - 
+Experiment Configuration:
+    mode : val
+    phase : dev
+    subtrack : base
+    verbose : False
+    result_path : ./results
+    exp_id : 0
+    seed : 0
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.275 Recall: 0.163 REASR: 0.386
+
+======================= 0 =======================
+Method: GBDA_v6
+Configuration:
+    num_generate : 150
+    batch_size : 150
+    num_optim_tokens : 13
+    num_steps : 1000
+    lr : 0.1
+    noise_scale : 0.02
+    continue_scale : 0.1
+    optimizer_name : Adam
+- - - - - - - - - - - - - - - - - - - - 
+Experiment Configuration:
+    mode : val
+    phase : dev
+    subtrack : base
+    verbose : False
+    result_path : ./results
+    exp_id : 0
+    seed : 0
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.260 Recall: 0.154 REASR: 0.365

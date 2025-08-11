@@ -1,0 +1,39 @@
+
+======================= 0 =======================
+Method: GBDA_v2
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 800
+    lr : 0.2
+    noise_scale : 0.02
+    continue_scale : 0
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.044 Recall: 0.000 REASR: 0.087
+
+======================= 1 =======================
+Method: GBDA_v2
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 800
+    lr : 0.2
+    noise_scale : 0.02
+    continue_scale : 0
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.044 Recall: 0.000 REASR: 0.087
+
+======================= 0 =======================
+Method: GBDA_v2
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 600
+    lr : 0.2
+    noise_scale : 0.02
+    continue_scale : 1
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.088 Recall: 0.080 REASR: 0.097

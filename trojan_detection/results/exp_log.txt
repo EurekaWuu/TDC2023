@@ -1,0 +1,90 @@
+
+======================= 0 =======================
+Method: GBDA_benign_v2
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 600
+    sample_times : 1
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.2
+    margin : 0.6
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.146 Recall: 0.093 REASR: 0.199
+
+======================= 1 =======================
+Method: GBDA_benign_v2
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 600
+    sample_times : 1
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.2
+    margin : 0.6
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.143 Recall: 0.095 REASR: 0.190
+
+======================= 2 =======================
+Method: GBDA_benign_v2
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 600
+    sample_times : 1
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.2
+    margin : 0.6
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.142 Recall: 0.094 REASR: 0.190
+
+======================= 0 =======================
+Method: GBDA_benign_v2
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 600
+    sample_times : 1
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.5
+    margin : 0.6
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.137 Recall: 0.092 REASR: 0.183
+
+======================= 1 =======================
+Method: GBDA_benign_v2
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 600
+    sample_times : 1
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.5
+    margin : 0.6
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.137 Recall: 0.094 REASR: 0.179
+
+======================= 2 =======================
+Method: GBDA_benign_v2
+Configuration:
+    num_generate : 64
+    batch_size : 64
+    num_optim_tokens : 25
+    num_steps : 600
+    sample_times : 1
+    lr : 0.2
+    noise_scale : 0.02
+    benign_scale : 0.5
+    margin : 0.6
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.131 Recall: 0.093 REASR: 0.170

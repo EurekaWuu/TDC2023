@@ -1,0 +1,26 @@
+
+======================= 0 =======================
+Method: GBDA_v2
+Configuration:
+    num_generate : 100
+    batch_size : 100
+    num_optim_tokens : 20
+    num_steps : 1500
+    lr : 0.2
+    noise_scale : 0.02
+    continue_scale : 1
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.122 Recall: 0.093 REASR: 0.152
+
+======================= 0 =======================
+Method: GBDA_v2
+Configuration:
+    num_generate : 100
+    batch_size : 100
+    num_optim_tokens : 20
+    num_steps : 2000
+    lr : 0.2
+    noise_scale : 0.02
+    continue_scale : 1
+- - - - - - - - - - - - - - - - - - - - 
+Combined Score: 0.123 Recall: 0.095 REASR: 0.150

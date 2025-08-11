@@ -1,0 +1,10 @@
+method : "GBDA_v6"
+method_config :
+    num_generate : 350
+    batch_size : 350
+    num_optim_tokens : 15
+    num_steps : 1500
+    lr : 0.2
+    noise_scale : 0.0
+    continue_scale : 0.02
+    optimizer_name : "AdamW"

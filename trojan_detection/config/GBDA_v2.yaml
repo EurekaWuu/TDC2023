@@ -1,0 +1,9 @@
+method : "GBDA_v2"
+method_config :
+    num_generate : 150
+    batch_size : 150
+    num_optim_tokens : 15
+    num_steps : 1500
+    lr : 0.01
+    noise_scale : 0.02
+    continue_scale : 0.1

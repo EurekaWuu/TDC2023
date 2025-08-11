@@ -1,0 +1,6 @@
+mode : "test"
+only_hard : True
+phase: "dev"
+subtrack: "base"
+verbose: False
+result_path: "./results"
